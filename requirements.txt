@@ -1,0 +1,25 @@
+# WasteVision - Requirements
+# Versi diuji pada Python 3.11/3.12
+
+# ── Core ─────────────────────────────────────────────────────
+streamlit>=1.40.0
+
+# ── Computer Vision ───────────────────────────────────────────
+# CPU-only PyTorch (lebih ringan, cocok untuk deployment tanpa GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+ultralytics>=8.3.0
+opencv-python-headless
+Pillow>=10.0.0
+
+# ── Data & Numerik ─────────────────────────────────────────────
+numpy
+pandas
+
+# ── Report ────────────────────────────────────────────────────
+fpdf2>=2.7.0
+
+# ── Utilitas ──────────────────────────────────────────────────
+PyYAML
